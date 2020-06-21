@@ -161,3 +161,163 @@ BackupYou - Резервное копирование по расписанию
 ![BackupYou](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/BackupYou-fit-500x364.jpg)
 
 [https://континентсвободы.рф/безопасность/резервное-копирование/backup-you.html](https://континентсвободы.рф/безопасность/резервное-копирование/backup-you.html)
+
+### Шифрование
+
+VeraCrypt - Шифрование жесткого диска
+
+![VeraCrypt](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/VeraCrypt-fit-500x430.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/veracrypt-шифрование-жесткого-диска.html](https://континентсвободы.рф/безопасность/шифрование/veracrypt-шифрование-жесткого-диска.html)
+
+CrococryptFile - Шифрование файлов и папок
+
+![CrococryptFile](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/CrococryptFile-fit-286x463.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/crococryptfile-шифрование-файлов-и-папок.html](https://континентсвободы.рф/безопасность/шифрование/crococryptfile-шифрование-файлов-и-папок.html)
+
+Gpg4win - Программа для шифрования файлов и папок
+
+![Gpg4win](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Gpg4win-fit-500x243.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/gpg4win-программа-для-шифрования-файлов-и-папок.html](https://континентсвободы.рф/безопасность/шифрование/gpg4win-программа-для-шифрования-файлов-и-папок.html)
+
+GostCrypt - Шифрование диска
+
+![gostcrypt](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/gostcrypt-fit-500x430.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/ghostcrypt-шифрование-диска.html](https://континентсвободы.рф/безопасность/шифрование/ghostcrypt-шифрование-диска.html)
+
+TrueCrypt - Шифрование диска (Шифровальщик)
+
+![truecrypt](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/teach_truecrypt15-fit-500x430.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/truecrypt-шифрование-диска-шифровальщик.html](https://континентсвободы.рф/безопасность/шифрование/truecrypt-шифрование-диска-шифровальщик.html)
+
+DiskCryptor - Шифрование разделов и USB устройств
+
+![DiskCryptor](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/DiskCryptor-fit-400x417.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/diskcryptor-шифрование-разделов-и-usb-устройств.html](https://континентсвободы.рф/безопасность/шифрование/diskcryptor-шифрование-разделов-и-usb-устройств.html)
+
+AxCrypt - Шифрование файлов и папок
+
+![AxCrypt](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/AxCrypt2.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/axcrypt-шифрование-файлов.html](https://континентсвободы.рф/безопасность/шифрование/axcrypt-шифрование-файлов.html)
+
+Cryptomator - Прозрачное шифрование файлов
+
+![Cryptomator](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Cryptomator-fit-500x357.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/cryptomator-прозрачное-шифрование-файлов.html](https://континентсвободы.рф/безопасность/шифрование/cryptomator-прозрачное-шифрование-файлов.html)
+
+LibreCrypt - Шифрование диска на лету
+
+![LibreCrypt](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/LibreCrypt-fit-500x438.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/librecrypt-шифрование-диска-на-лету.html](https://континентсвободы.рф/безопасность/шифрование/librecrypt-шифрование-диска-на-лету.html)
+
+CipherShed - Шифрование файлов и целых дисков
+
+![CipherShed](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/CipherShed-fit-500x428.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/ciphershed-шифрование-файлов-и-целых-дисков.html](https://континентсвободы.рф/безопасность/шифрование/ciphershed-шифрование-файлов-и-целых-дисков.html)
+
+Encrypted Notepad - Зашифрованный блокнот
+
+![EncryptedNotepad](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/EncryptedNotepad-fit-499x345.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/encrypted-notepad-зашифрованный-блокнот.html](https://континентсвободы.рф/безопасность/шифрование/encrypted-notepad-зашифрованный-блокнот.html)
+
+FreeOTFE - Шифрование диска на-лету
+
+![FreeOTFE](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/FreeOTFE-fit-500x242.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/freeotfe-шифрование-диска-на-лету.html](https://континентсвободы.рф/безопасность/шифрование/freeotfe-шифрование-диска-на-лету.html)
+
+RedNotepad - Текстовый редактор с шифрованием
+
+![RedNotepad](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/RedNotepad-fit-500x266.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/rednotepad-текстовый-редактор-с-шифрованием.html](https://континентсвободы.рф/безопасность/шифрование/rednotepad-текстовый-редактор-с-шифрованием.html)
+
+RuSimpleCrypt - Шифрование файлов
+
+![RuSimpleCrypt](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/RuSimpleCrypt-fit-500x362.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/rusimplecrypt-шифрование-файлов.html](https://континентсвободы.рф/безопасность/шифрование/rusimplecrypt-шифрование-файлов.html)
+
+XorCryptWin - Шифрование файлов
+
+![XorCryptWin](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/XorCryptWin-fit-351x347.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/xorcryptwin-шифрование-файлов.html](https://континентсвободы.рф/безопасность/шифрование/xorcryptwin-шифрование-файлов.html)
+
+NeoCrypt - Криптографическая защита файлов
+
+![NeoCrypt](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/NeoCrypt-fit-414x500.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/neocrypt-криптографическая-защита-файлов.html](https://континентсвободы.рф/безопасность/шифрование/neocrypt-криптографическая-защита-файлов.html)
+
+EncFSMP - Создание и монтирование зашифрованных папок
+
+![EncFSMP](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/EncFSMP-fit-475x282.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/encfsmp-создание-и-монтирование-зашифрованных-папок.html](https://континентсвободы.рф/безопасность/шифрование/encfsmp-создание-и-монтирование-зашифрованных-папок.html)
+
+Cryptotext Editor - Текстовый редактор с шифрованием
+
+![CryptotextEditor](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/CryptotextEditor-fit-500x330.jpg)
+
+[https://континентсвободы.рф/безопасность/шифрование/cryptotext-editor-текстовый-редактор-с-шифрованием.html](https://континентсвободы.рф/безопасность/шифрование/cryptotext-editor-текстовый-редактор-с-шифрованием.html)
+
+Lazar Crypter - Шифрование файлов через контекстное меню
+
+![Lazar_Crypter](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Lazar_Crypter-fit-400x428.jpeg)
+
+[https://континентсвободы.рф/безопасность/шифрование/lazar-crypter-шифрование-файлов-через-контекстное-меню.html](https://континентсвободы.рф/безопасность/шифрование/lazar-crypter-шифрование-файлов-через-контекстное-меню.html)
+
+### Надежное удаление
+
+Eraser - Безопасное удаление данных с диска
+
+![eraser](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/eraser-fit-499x367.jpg)
+
+[https://континентсвободы.рф/безопасность/удаление/eraser-безопасное-удаление-данных-с-диска.html](https://континентсвободы.рф/безопасность/удаление/eraser-безопасное-удаление-данных-с-диска.html)
+
+Master remove files - Безвозвратное удаление файлов
+
+![Masterremovefiles](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Masterremovefiles-fit-500x281.jpg)
+
+[https://континентсвободы.рф/безопасность/удаление/master-remove-files-удаление-файлов.html](https://континентсвободы.рф/безопасность/удаление/master-remove-files-удаление-файлов.html)
+
+Permadelete - Свободный шредер файлов
+
+![Permadelete](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Permadelete-fit-500x294.jpg)
+
+[https://континентсвободы.рф/безопасность/удаление/permadelete-шредер-файлов.html](https://континентсвободы.рф/безопасность/удаление/permadelete-шредер-файлов.html)
+
+BitKiller - Надежное удаление файлов
+
+![BitKiller](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/BitKiller-fit-500x311.jpg)
+
+[https://континентсвободы.рф/безопасность/удаление/bitkiller-надежное-удаление-файлов.html](https://континентсвободы.рф/безопасность/удаление/bitkiller-надежное-удаление-файлов.html)
+
+DeadLock - Удаление заблокированных файлов и папок
+
+![DeadLock](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/DeadLock-fit-500x353.jpg)
+
+[https://континентсвободы.рф/безопасность/удаление/deadlock-разблокировка-файлов.html](https://континентсвободы.рф/безопасность/удаление/deadlock-разблокировка-файлов.html)
+
+File Wiper - Безопасное уничтожение содержимого файлов
+
+![FileWiper](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/FileWiper-fit-500x377.jpg)
+
+[https://континентсвободы.рф/безопасность/удаление/file-wiper-уничтожение-содержимого-файлов.html](https://континентсвободы.рф/безопасность/удаление/file-wiper-уничтожение-содержимого-файлов.html)
+
+PeaUtils - Хеш-суммы и безопасное удаление файлов
+
+![PeaUtils](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/PeaUtils-fit-500x281.jpg)
+
+[https://континентсвободы.рф/безопасность/удаление/peautils-хеш.html](https://континентсвободы.рф/безопасность/удаление/peautils-хеш.html)
