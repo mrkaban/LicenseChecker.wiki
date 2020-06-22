@@ -659,3 +659,155 @@ SolveSpace - 2D и 3D CAD
 ![SolveSpace](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/SolveSpace-fit-500x361.jpg)
 
 [https://континентсвободы.рф/графика/сапр/solvespace-2d-и-3d-cad.html](https://континентсвободы.рф/графика/сапр/solvespace-2d-и-3d-cad.html)
+
+BoardCAD - CAD-система досок для серфинга
+
+![BoardCAD](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/BoardCAD-fit-500x266.jpg)
+
+[https://континентсвободы.рф/графика/сапр/boardcad-cad-система-досок-для-серфинга.html](https://континентсвободы.рф/графика/сапр/boardcad-cad-система-досок-для-серфинга.html)
+
+gCAD3D - 3D CAD CAM
+
+![gCAD3D](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/gCAD3D.jpg)
+
+[https://континентсвободы.рф/графика/сапр/gcad3d-3d-cad-cam.html](https://континентсвободы.рф/графика/сапр/gcad3d-3d-cad-cam.html)
+
+BRL-CAD - Моделирование составных объёмных тел
+
+![brl-cad](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/brl-cad-fit-500x313.jpg)
+
+[https://континентсвободы.рф/графика/сапр/brl-cad-моделирование-составных-объёмных-тел.html](https://континентсвободы.рф/графика/сапр/brl-cad-моделирование-составных-объёмных-тел.html)
+
+AutoQ3D Community - 3D моделирование и текстурирование
+
+![AutoQ3DCommunity](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/AutoQ3DCommunity-fit-500x375.jpg)
+
+[https://континентсвободы.рф/графика/сапр/autoq3d-community-3d-моделирование-и-текстурирование.html](https://континентсвободы.рф/графика/сапр/autoq3d-community-3d-моделирование-и-текстурирование.html)
+
+FidoCadJ - 2D векторный редактор для электроники
+
+![fidocadj](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/fidocadj-fit-500x380.jpg)
+
+[https://континентсвободы.рф/графика/сапр/fidocadj-2d-векторный-графический-редактор-для-электроники.html](https://континентсвободы.рф/графика/сапр/fidocadj-2d-векторный-графический-редактор-для-электроники.html)
+
+JMCAD - Моделирование сложных динамических систем
+
+![JMCAD](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/JMCAD-fit-500x278.jpg)
+
+[https://континентсвободы.рф/графика/сапр/jmcad-моделирование-сложных-динамических-систем.html](https://континентсвободы.рф/графика/сапр/jmcad-моделирование-сложных-динамических-систем.html)
+
+Electric - Разработка электрических схем
+
+![electric](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/electric-fit-341x400.jpg)
+
+[https://континентсвободы.рф/графика/сапр/electric-разработка-электрических-схем.html](https://континентсвободы.рф/графика/сапр/electric-разработка-электрических-схем.html)
+
+DraftCable - Средство проектирования блок-схем
+
+![DraftCable](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/DraftCable-fit-499x390.jpg)
+
+[https://континентсвободы.рф/графика/сапр/draftcable-средство-проектирования-блок-схем.html](https://континентсвободы.рф/графика/сапр/draftcable-средство-проектирования-блок-схем.html)
+
+XTrackCAD - Проектирование железнодорожных макетов
+
+![XTrackCAD](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/XTrackCAD-fit-500x354.jpg)
+
+[https://континентсвободы.рф/графика/сапр/xtrackcad-проектирование-железнодорожных-макетов.html](https://континентсвободы.рф/графика/сапр/xtrackcad-проектирование-железнодорожных-макетов.html)
+
+Archimedes - САПР для архитекторов
+
+![Archimedes](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Archimedes-fit-500x359.jpg)
+
+[https://континентсвободы.рф/графика/сапр/archimedes-сапр-для-архитекторов.html](https://континентсвободы.рф/графика/сапр/archimedes-сапр-для-архитекторов.html)
+
+FREE! Ship Plus в Lazarus - Дизайн корабля с нуля
+
+![FREEshipPlus](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/FREEshipPlus-fit-500x265.jpg)
+
+[https://континентсвободы.рф/графика/сапр/free-ship-plus-в-lazarus.html](https://континентсвободы.рф/графика/сапр/free-ship-plus-в-lazarus.html)
+
+VoxCad - Создание воксел объектов
+
+![VoxCad](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/VoxCad-fit-500x485.jpg)
+
+[https://континентсвободы.рф/графика/сапр/voxcad-создание-воксел-объектов.html](https://континентсвободы.рф/графика/сапр/voxcad-создание-воксел-объектов.html)
+
+JDrafting - CAD для упражнений технического рисования
+
+![JDrafting](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/JDrafting-fit-500x266.jpg)
+
+[https://континентсвободы.рф/графика/сапр/jdrafting-cad-для-упражнений-технического-рисования.html](https://континентсвободы.рф/графика/сапр/jdrafting-cad-для-упражнений-технического-рисования.html)
+
+Seamly2D - Проектирование шаблонов одежды
+
+![Seamly2D](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Seamly2D-fit-500x264.jpg)
+
+[https://континентсвободы.рф/графика/сапр/seamly2d-одежда.html](https://континентсвободы.рф/графика/сапр/seamly2d-одежда.html)
+
+PotterDraw - Проектирование и визуализация керамики
+
+![PotterDraw](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/PotterDraw-fit-500x255.jpg)
+
+[https://континентсвободы.рф/графика/сапр/potterdraw-проектирование-и-визуализация-керамики.html](https://континентсвободы.рф/графика/сапр/potterdraw-проектирование-и-визуализация-керамики.html)
+
+ZET Evacuation Tool - Моделирование эвакуации в зданиях
+
+![ZET-Evacuation-Tool](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/ZET-Evacuation-Tool-fit-500x414.jpg)
+
+[https://континентсвободы.рф/графика/сапр/zet-evacuation-tool-моделирование-эвакуации-в-зданиях.html](https://континентсвободы.рф/графика/сапр/zet-evacuation-tool-моделирование-эвакуации-в-зданиях.html)
+
+CircuitMod - Инструмент моделирования схем
+
+![circuitmod](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/circuitmod-fit-500x372.jpg)
+
+[https://континентсвободы.рф/графика/сапр/circuitmod-инструмент-моделирования-схем.html](https://континентсвободы.рф/графика/сапр/circuitmod-инструмент-моделирования-схем.html)
+
+Sailcut CAD - Проектирование парусов
+
+![SailcutCAD](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/SailcutCAD-fit-500x392.jpg)
+
+[https://континентсвободы.рф/графика/сапр/sailcut-cad-парус.html](https://континентсвободы.рф/графика/сапр/sailcut-cad-парус.html)
+
+simutron - Имитатор электронных схем
+
+![simutron](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/simutron-fit-500x292.jpg)
+
+[https://континентсвободы.рф/графика/сапр/simutron-имитатор-электронных-схем.html](https://континентсвободы.рф/графика/сапр/simutron-имитатор-электронных-схем.html)
+
+ControlRoom - Свободное решение APC
+
+![OpenAPC](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/OpenAPC-fit-500x341.jpg)
+
+[https://континентсвободы.рф/графика/сапр/openapc-apc.html](https://континентсвободы.рф/графика/сапр/openapc-apc.html)
+
+Itecad - Автоматизация электронного проектирования (EDA)
+
+![Itecad](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Itecad-fit-500x271.jpg)
+
+[https://континентсвободы.рф/графика/сапр/itecad-eda.html](https://континентсвободы.рф/графика/сапр/itecad-eda.html)
+
+DACPEI - Проектирование самолетов с неподвижным крылом
+
+![DACPEI](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/DACPEI-fit-500x269.jpg)
+
+[https://континентсвободы.рф/графика/сапр/dacpei-самолеты.html](https://континентсвободы.рф/графика/сапр/dacpei-самолеты.html)
+
+Ultimaker Cura - Слайсер
+
+![UltimakerCura](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/UltimakerCura-fit-500x293.jpg)
+
+[https://континентсвободы.рф/графика/сапр/ultimaker-cura.html](https://континентсвободы.рф/графика/сапр/ultimaker-cura.html)
+
+Остальные программы для работы с графикой можно найти [тут](https://континентсвободы.рф/графика.html).
+
+Свободные офисные программы [https://континентсвободы.рф/офис.html](https://континентсвободы.рф/офис.html)
+
+Программы для работы с CD и DVD дисками [https://континентсвободы.рф/cd-dvd.html](https://континентсвободы.рф/cd-dvd.html)
+
+Программы для работы с сетью и интернетом [https://континентсвободы.рф/интернет.html](https://континентсвободы.рф/интернет.html)
+
+Программы для работы с мультимедиа [https://континентсвободы.рф/мультимедиа.html](https://континентсвободы.рф/мультимедиа.html)
+
+Системные утилиты с открытым исходным кодом под свободными лицензиями для Windows [https://континентсвободы.рф/утилиты.html](https://континентсвободы.рф/утилиты.html)
+
+Интегрированные среды разработки [https://континентсвободы.рф/разработчику.html](https://континентсвободы.рф/разработчику.html)
