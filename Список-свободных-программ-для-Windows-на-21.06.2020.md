@@ -1,13 +1,17 @@
 ##  Безопасность
 ###  Антивирусы
 Clam Sentinel - Антивирусный монитор (резидентный)
+
 ![ClamSentinel](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/ClamSentinel-fit-500x195.jpg)
+
 [https://континентсвободы.рф/безопасность/антивирусы/clam-sentinel-антивирусный-монитор-резидентный.html](https://континентсвободы.рф/безопасность/антивирусы/clam-sentinel-антивирусный-монитор-резидентный.html)
+
 ClamWin - Антивирусный сканер
 
 ![ClamWin](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/ClamWin-antivirusniy-scaner-fit-500x387.jpg)
 
 [https://континентсвободы.рф/безопасность/антивирусы/clamwin-антивирусный-сканер-бесплатный-антивирус.html](https://континентсвободы.рф/безопасность/антивирусы/clamwin-антивирусный-сканер-бесплатный-антивирус.html)
+
 GPM Antivirus - Антивирус с открытым исходным кодом
 
 ![GPM](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/GPM-fit-500x315.jpg)
@@ -320,3 +324,179 @@ PeaUtils - Хеш-суммы и безопасное удаление файло
 ![PeaUtils](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/PeaUtils-fit-500x281.jpg)
 
 [https://континентсвободы.рф/безопасность/удаление/peautils-хеш.html](https://континентсвободы.рф/безопасность/удаление/peautils-хеш.html)
+
+KeePass - Хранитель паролей (Хранилище)
+
+![keepass](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/keepass-1-fit-499x390.png)
+
+[https://континентсвободы.рф/безопасность/пароли/keepass-хранитель-паролей-хранилище.html](https://континентсвободы.рф/безопасность/пароли/keepass-хранитель-паролей-хранилище.html)
+
+PWGen - Профессиональный генератор паролей
+
+![pwgen](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/pwgen-fit-300x359.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/pwgen-профессиональный-генератор-паролей.html](https://континентсвободы.рф/безопасность/пароли/pwgen-профессиональный-генератор-паролей.html)
+
+UPM - Универсальный менеджер паролей
+
+![upm](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/upm.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/upm-универсальный-менеджер-паролей.html](https://континентсвободы.рф/безопасность/пароли/upm-универсальный-менеджер-паролей.html)
+
+PINs - Хранитель паролей
+
+![PINs](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/PINs-fit-500x375.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/pins-хранитель-паролей.html](https://континентсвободы.рф/безопасность/пароли/pins-хранитель-паролей.html)
+
+AES256 Password Manager - Простой менеджер паролей
+
+![AES256PasswordManager](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/AES256PasswordManager-fit-500x311.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/aes256-password-manager-простой-менеджер-паролей.html](https://континентсвободы.рф/безопасность/пароли/aes256-password-manager-простой-менеджер-паролей.html)
+
+CubePass - Менеджер паролей
+
+![CubePass](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/CubePass.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/cubepass-менеджер-паролей.html](https://континентсвободы.рф/безопасность/пароли/cubepass-менеджер-паролей.html)
+
+Free Key Generator - Генератор паролей
+
+![FreeKeyGenerator](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/FreeKeyGenerator.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/free-key-generator-генератор-паролей.html](https://континентсвободы.рф/безопасность/пароли/free-key-generator-генератор-паролей.html)
+
+M3D5 Password Manager - Менеджер паролей
+
+![M3D5PasswordManager](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/M3D5PasswordManager.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/m3d5-password-manager-менеджер-паролей.html](https://континентсвободы.рф/безопасность/пароли/m3d5-password-manager-менеджер-паролей.html)
+
+yagodu - Хранение паролей и других данных
+
+![yagodu](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/yagodu-fit-500x338.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/yagodu-хранение-паролей-и-других-данных.html](https://континентсвободы.рф/безопасность/пароли/yagodu-хранение-паролей-и-других-данных.html)
+
+LazLock - Портативный менеджер паролей
+
+![LazLock](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/LazLock-fit-500x406.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/lazlock-портативный-менеджер-паролей.html](https://континентсвободы.рф/безопасность/пароли/lazlock-портативный-менеджер-паролей.html)
+
+KeePassXC - Надежный менеджер паролей
+
+![KeePassXC](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/KeePassXC-fit-500x391.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/keepassxc-надежный-менеджер-паролей.html](https://континентсвободы.рф/безопасность/пароли/keepassxc-надежный-менеджер-паролей.html)
+
+KeePassX - Менеджер паролей для Windows и Linux
+
+![KeePassX](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/KeePassX-fit-500x334.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/keepassx-менеджер-паролей.html](https://континентсвободы.рф/безопасность/пароли/keepassx-менеджер-паролей.html)
+
+PassGenWin - Генератор псевдослучайных паролей
+
+![PassGenWin](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/PassGenWin-fit-374x500.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/passgenwin-генератор-псевдослучайных-паролей.html](https://континентсвободы.рф/безопасность/пароли/passgenwin-генератор-псевдослучайных-паролей.html)
+
+Gryptonite - Управление секретными сведениями
+
+![Gryptonite](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Gryptonite-fit-500x364.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/gryptonite-управление-секретными-сведениями.html](https://континентсвободы.рф/безопасность/пароли/gryptonite-управление-секретными-сведениями.html)
+
+QuickPasswordGenerator - Произвольный пароль
+
+![QuickPasswordGenerator](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/QuickPasswordGenerator.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/quickpasswordgenerator-произвольный-пароль.html](https://континентсвободы.рф/безопасность/пароли/quickpasswordgenerator-произвольный-пароль.html)
+
+CyoHash - Контрольные суммы через правую кнопку мыши
+
+![CyoHash](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/CyoHash-fit-500x345.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/cyohash-контрольные-суммы-через-правую-кнопку-мыши.html](https://континентсвободы.рф/безопасность/пароли/cyohash-контрольные-суммы-через-правую-кнопку-мыши.html)
+
+ruAdvancedPasswordGenerator - Простой генератор паролей
+
+![ruAdvancedPasswordGenerator](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/ruAdvancedPasswordGenerator-fit-500x309.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/ruapg-генератор-паролей.html](https://континентсвободы.рф/безопасность/пароли/ruapg-генератор-паролей.html)
+
+QPass - Менеджер паролей
+
+![QPassPasswordManager](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/QPassPasswordManager-fit-500x343.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/qpass-менеджер-паролей.html](https://континентсвободы.рф/безопасность/пароли/qpass-менеджер-паролей.html)
+
+Passbook - Менеджер паролей
+
+![Passbook](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Passbook-fit-500x311.jpg)
+
+[https://континентсвободы.рф/безопасность/пароли/passbook-менеджер-паролей.html](https://континентсвободы.рф/безопасность/пароли/passbook-менеджер-паролей.html)
+
+### Прочее
+
+DaemonFS - Мониторинг изменений файлов
+
+![DaemonFS](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/DaemonFS-fit-500x358.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/daemonfs-мониторинг-изменений-файлов.html](https://континентсвободы.рф/безопасность/прочее/daemonfs-мониторинг-изменений-файлов.html)
+
+FileVerifier++ - Проверка целостности файлов
+
+![FileVerifier](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/FileVerifier-fit-500x375.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/fileverifier-проверка-целостности-файлов.html](https://континентсвободы.рф/безопасность/прочее/fileverifier-проверка-целостности-файлов.html)
+
+Hide In Picture - Скрытие файлов в изображении
+
+![HideInPicture](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/HideInPicture-fit-500x344.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/hide-in-picture-скрытие-файлов-в-изображении.html](https://континентсвободы.рф/безопасность/прочее/hide-in-picture-скрытие-файлов-в-изображении.html)
+
+Autopsy - Криминалистический анализ содержимого носителей информации и папок
+
+![Autopsy](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Autopsy-fit-500x266.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/autopsy-криминалистический-анализ-носителей-информации-и-папок.html](https://континентсвободы.рф/безопасность/прочее/autopsy-криминалистический-анализ-носителей-информации-и-папок.html)
+
+SilentEye - Скрытый текст в картинке или аудиофайле
+
+![SilentEye](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/SilentEye-fit-400x427.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/silenteye-скрытый-текст-в-картинке-или-аудиофайле.html](https://континентсвободы.рф/безопасность/прочее/silenteye-скрытый-текст-в-картинке-или-аудиофайле.html)
+
+Steganosia - Скрытие всех типов файлов в картинке
+
+![Steganosia](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Steganosia-fit-439x283.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/steganosia-скрытие-всех-типов-файлов-в-картинке.html](https://континентсвободы.рф/безопасность/прочее/steganosia-скрытие-всех-типов-файлов-в-картинке.html)
+
+Virus Effect Remover - Устранение последствий вирусов
+
+![VirusEffectRemover](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/VirusEffectRemover-fit-499x334.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/virus-effect-remover-устранение-последствий-вирусов.html](https://континентсвободы.рф/безопасность/прочее/virus-effect-remover-устранение-последствий-вирусов.html)
+
+Checksum Control - Проверка и запись контрольных сумм
+
+![ChecksumControl](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/ChecksumControl-fit-303x300.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/checksum-control-проверка-и-запись-контрольных-сумм-файлов.html](https://континентсвободы.рф/безопасность/прочее/checksum-control-проверка-и-запись-контрольных-сумм-файлов.html)
+
+RapidCRC - Проверка и создание CRC32 и MD5
+
+![rapidCRC](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/rapidCRC-fit-400x306.JPG)
+
+[https://континентсвободы.рф/безопасность/прочее/rapidcrc-проверка-и-создание-crc32-и-md5.html](https://континентсвободы.рф/безопасность/прочее/rapidcrc-проверка-и-создание-crc32-и-md5.html)
+
+iSpy - Обнаружение движения, запись и оповещение
+
+![iSpy](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/iSpy-fit-500x266.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/ispy-обнаружение-движения,-запись-и-оповещение.html](https://континентсвободы.рф/безопасность/прочее/ispy-обнаружение-движения,-запись-и-оповещение.html)
