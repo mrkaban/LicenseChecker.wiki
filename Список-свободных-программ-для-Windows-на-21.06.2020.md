@@ -536,3 +536,126 @@ Scene - Отслеживание объектов
 ![Scene](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Scene-fit-500x420.jpg)
 
 [https://континентсвободы.рф/безопасность/прочее/scene-отслеживание-объектов.html](https://континентсвободы.рф/безопасность/прочее/scene-отслеживание-объектов.html)
+
+## Графика
+### САПР - Системы автоматизированного проектирования
+
+Qucs - Почти универсальный симулятор электронных цепей
+
+![Qucs](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Qucs-fit-500x295.jpg)
+
+[https://континентсвободы.рф/графика/сапр/qucs-почти-универсальный-симулятор-электронных-цепей.html](https://континентсвободы.рф/графика/сапр/qucs-почти-универсальный-симулятор-электронных-цепей.html)
+
+KiCad - Разработка электрических схем и печатных плат
+
+![KiCad](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/KiCad-fit-500x289.jpg)
+
+[https://континентсвободы.рф/графика/сапр/kicad-разработка-электрических-схем-и-печатных-плат.html](https://континентсвободы.рф/графика/сапр/kicad-разработка-электрических-схем-и-печатных-плат.html)
+
+QElectroTech - Редактор электрических схем
+
+![qelectrotech](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/qelectrotech-fit-500x265.jpg)
+
+[https://континентсвободы.рф/графика/сапр/qelectrotech-редактор-электронных-схем.html](https://континентсвободы.рф/графика/сапр/qelectrotech-редактор-электронных-схем.html)
+
+TinyCAD - Программа для рисования электронных схем
+
+![TinyCAD](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/TinyCAD-fit-500x360.jpg)
+
+[https://континентсвободы.рф/графика/сапр/tinycad-программа-для-рисования-электронных-схем.html](https://континентсвободы.рф/графика/сапр/tinycad-программа-для-рисования-электронных-схем.html)
+
+Peda - Проектирование схем и печатных плат
+
+![peda](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/peda-fit-500x312.jpg)
+
+[https://континентсвободы.рф/графика/сапр/peda-проектирование-схем-и-печатных-плат.html](https://континентсвободы.рф/графика/сапр/peda-проектирование-схем-и-печатных-плат.html)
+
+Logic Gate Simulator - Эксперименты с логическими элементами
+
+![LogicGateSimulator](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/LogicGateSimulator-fit-500x385.jpg)
+
+[https://континентсвободы.рф/графика/сапр/logic-gate-simulator-эксперименты-с-логическими-элементами.html](https://континентсвободы.рф/графика/сапр/logic-gate-simulator-эксперименты-с-логическими-элементами.html)
+
+Logisim - Разработка и моделирование цифровых схем
+
+![logisim](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/logisim-fit-500x280.JPG)
+
+[https://континентсвободы.рф/графика/сапр/logisim-разработка-и-моделирование-цифровых-схем.html](https://континентсвободы.рф/графика/сапр/logisim-разработка-и-моделирование-цифровых-схем.html)
+
+FreeCAD - Бесплатная трехмерная САПР
+
+![freecad](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/freecad-fit-500x266.jpg)
+
+[https://континентсвободы.рф/графика/сапр/freecad-бесплатная-трехмерная-сапр.html](https://континентсвободы.рф/графика/сапр/freecad-бесплатная-трехмерная-сапр.html)
+
+Fritzing - Разработка аппаратных средств
+
+![Fritzing](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Fritzing-fit-500x361.jpg)
+
+[https://континентсвободы.рф/графика/сапр/fritzing-разработка-аппаратных-средств.html](https://континентсвободы.рф/графика/сапр/fritzing-разработка-аппаратных-средств.html)
+
+LibreCAD - Бесплатная САПР
+
+![LibreCAD](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/LibreCAD3-fit-422x250.jpg)
+
+[https://континентсвободы.рф/графика/сапр/librecad-бесплатная-сапр.html](https://континентсвободы.рф/графика/сапр/librecad-бесплатная-сапр.html)
+
+Circuit Sandbox - Визуальный строитель логических цепей
+
+![CircuitSandbox](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/CircuitSandbox-fit-500x389.jpg)
+
+[https://континентсвободы.рф/графика/сапр/circuit-sandbox-визуальный-строитель-логических-цепей.html](https://континентсвободы.рф/графика/сапр/circuit-sandbox-визуальный-строитель-логических-цепей.html)
+
+DXF2GCODE - Преобразование 2D DXF в G-Code
+
+![DXF2GCODE](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/DXF2GCODE-fit-500x417.jpg)
+
+[https://континентсвободы.рф/графика/сапр/dxf2gcode-преобразование-2d-dxf-в-g-code.html](https://континентсвободы.рф/графика/сапр/dxf2gcode-преобразование-2d-dxf-в-g-code.html)
+
+ZCad - САПР для 2D черчения и 3D моделирования
+
+![ZCad](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/ZCad-fit-500x379.jpg)
+
+[https://континентсвободы.рф/графика/сапр/zcad-сапр-для-2d-черчения-и-3d-моделирования.html](https://континентсвободы.рф/графика/сапр/zcad-сапр-для-2d-черчения-и-3d-моделирования.html)
+
+Open CASCADE - Система автоматизированного проектирования
+
+![opencascade](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/opencascade1-fit-500x375.gif)
+
+[https://континентсвободы.рф/графика/сапр/open-cascade-система-автоматизированного-проектирования.html](https://континентсвободы.рф/графика/сапр/open-cascade-система-автоматизированного-проектирования.html)
+
+NaroCAD - 3D CAD программное обеспечение
+
+![narocad](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/narocad-fit-400x249.jpg)
+
+[https://континентсвободы.рф/графика/сапр/narocad-3d-cad-программное-обеспечение.html](https://континентсвободы.рф/графика/сапр/narocad-3d-cad-программное-обеспечение.html)
+
+OpenSCAD - Создание твердых 3D объектов
+
+![OpenSCAD](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/OpenSCAD-fit-500x266.jpg)
+
+[https://континентсвободы.рф/графика/сапр/openscad-создание-твердых-3d-объектов.html](https://континентсвободы.рф/графика/сапр/openscad-создание-твердых-3d-объектов.html)
+
+Valentina - Создание лекал одежды
+
+![Valentina](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Valentina-fit-500x329.jpg)
+
+[https://континентсвободы.рф/графика/сапр/valentina-создание-лекал-одежды.html](https://континентсвободы.рф/графика/сапр/valentina-создание-лекал-одежды.html)
+
+HPGLViewer - Просмотр PLT и HPGL файлов
+
+![HPGLViewer](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/HPGLViewer-fit-333x500.JPG)
+
+[https://континентсвободы.рф/графика/сапр/hpglviewer-просмотр-plt-и-hpgl-файлов.html](https://континентсвободы.рф/графика/сапр/hpglviewer-просмотр-plt-и-hpgl-файлов.html)
+
+QCAD Community Edition - Бесплатная 2D САПР
+
+![QCAD](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/QCAD-fit-500x267.jpg)
+
+[https://континентсвободы.рф/графика/сапр/qcad-бесплатная-2d-сапр.html](https://континентсвободы.рф/графика/сапр/qcad-бесплатная-2d-сапр.html)
+
+SolveSpace - 2D и 3D CAD
+
+![SolveSpace](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/SolveSpace-fit-500x361.jpg)
+
+[https://континентсвободы.рф/графика/сапр/solvespace-2d-и-3d-cad.html](https://континентсвободы.рф/графика/сапр/solvespace-2d-и-3d-cad.html)
