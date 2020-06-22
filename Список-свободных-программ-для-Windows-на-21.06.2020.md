@@ -500,3 +500,39 @@ iSpy - Обнаружение движения, запись и оповещен
 ![iSpy](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/iSpy-fit-500x266.jpg)
 
 [https://континентсвободы.рф/безопасность/прочее/ispy-обнаружение-движения,-запись-и-оповещение.html](https://континентсвободы.рф/безопасность/прочее/ispy-обнаружение-движения,-запись-и-оповещение.html)
+
+ContaCam - Видеонаблюдение и мониторинг веб-камеры
+
+![ContaCam](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/ContaCam-fit-500x255.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/contacam-видеонаблюдение-и-мониторинг-веб-камеры.html](https://континентсвободы.рф/безопасность/прочее/contacam-видеонаблюдение-и-мониторинг-веб-камеры.html)
+
+WebLocker - Родительский контроль
+
+![WebLocker](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/WebLocker-fit-400x522.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/weblocker-родительский-контроль.html](https://континентсвободы.рф/безопасность/прочее/weblocker-родительский-контроль.html)
+
+Jacksum - Вычисление и проверка контрольных сумм
+
+![jacksum](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/jacksum-fit-500x281.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/jacksum-вычисление-и-проверка-контрольных-сумм.html](https://континентсвободы.рф/безопасность/прочее/jacksum-вычисление-и-проверка-контрольных-сумм.html)
+
+File Watcher Simple - Отслеживание изменений файлов
+
+![FileWatcherSimple](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/FileWatcherSimple-fit-500x378.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/file-watcher-simple.html](https://континентсвободы.рф/безопасность/прочее/file-watcher-simple.html)
+
+GtkHash - Контрольная сумма файла
+
+![GtkHash](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/GtkHash-fit-500x324.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/gtkhash-контрольная-сумма-файла.html](https://континентсвободы.рф/безопасность/прочее/gtkhash-контрольная-сумма-файла.html)
+
+Scene - Отслеживание объектов
+
+![Scene](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/thumbnails/images/Scene-fit-500x420.jpg)
+
+[https://континентсвободы.рф/безопасность/прочее/scene-отслеживание-объектов.html](https://континентсвободы.рф/безопасность/прочее/scene-отслеживание-объектов.html)
